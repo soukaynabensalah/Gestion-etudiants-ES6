@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion etudiants</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer type="module"></script>
+</head>
+<body>
+   <div class="container">
+        <div id="app">
+        <h1>Ajouter étudiant</h1>
+        <form method="post" >
+            <div class="form-group">
+                <label for="nom">Nom:</label>
+                <input type="text" class="form-control" id="nom" name="nom" required>
+            </div>
+            <div class="form-group">
+                <label for="age">Date naissance:</label>
+                <input type="date" class="form-control" id="date" name="age" required>
+            </div>
+            <div class="form-group">
+                <label for="note">Note:</label>
+                <input type="number" class="form-control" id="note" name="note" step="0.01" max="20" min="0" required>
+            </div>
+            <button type="submit" class="btn btn-success my-2" id="addBtn">Ajouter</button>
+        </form>
+        <h1>Liste des étudiants</h1>
+        <span><button class="btn btn-primary" id="refresh" >Actualiser la list</button></span>
+        <div class="table-responsive my-3">
+            <table class="table table-striped table-responsive">
+            <thead class="thead-dark">
+                <tr>
+                    <th class="sort-id">ID</th>
+                    <th class="sort-name">Nom</th>
+                    <th class="sort-age">Age</th>
+                    <th class="sort-note">Note</th>
+                    <th>Opérations</th>
+                </tr>
+                </thead>
+            <tbody class="liste-etudiants"></tbody>
+        </table>
+        </div>
+    </div>
+   </div>
+</body>
+</html>
